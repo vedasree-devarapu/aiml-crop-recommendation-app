@@ -1,2 +1,27 @@
-print("hi")
-print("hello")
+import pandas as pd
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.model_selection import train_test_split
+from sklearn.metrics import accuracy_score,confusion_matrix,classification_report
+df=pd.read_csv("Crop_recommendation.csv")
+print(df)
+print(df.info())
+
+x=df.drop('label',axis=1)
+y=df['label']
+print(x)
+print(y)
+
+x1,x2,y1,y2=train_test_split(x,y,test_size=0.2,random_state=42,stratify=y)
+print(x1)
+print(y1)
+
+model = RandomForestClassifier(n_estimators=100,random_state=42)
+model.fit(x1,y1)
+
+y_pred=model.predict(x2)
+accuracy=accuracy_score(y2,y_pred)
+print(accuracy*100)
+
+a=[[95,40,43,24.84,82.002744,7.533,278.9536]]
+pre=model.predict(a)
+print(pre)
