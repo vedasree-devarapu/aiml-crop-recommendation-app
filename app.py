@@ -115,7 +115,7 @@ button[data-baseweb="tab"] {
 
 /* Input labels */
 [data-testid="stWidgetLabel"] {
-    color: #183b20 !important;
+    color: #FFDB58 !important;
 }
     </style>
     """,
