@@ -104,7 +104,7 @@ label {
 
 /* Navigation tab text */
 button[data-baseweb="tab"] {
-    color:#1B4332 !important;
+    color : black !important;
     font-weight: bold !important;
 }
 
