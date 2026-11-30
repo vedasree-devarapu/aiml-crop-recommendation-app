@@ -1,3 +1,7 @@
+# Crop Recommendation & Soil Analyzer - Streamlit App
+# Keep this file in the same folder as:
+#   1. crop_model.pkl
+#   2. Crop_recommendation.csv
 
 from pathlib import Path
 
@@ -175,52 +179,10 @@ st.markdown(
 # --------------------------------------------------
 # NAVIGATION TABS
 # --------------------------------------------------
-home_tab, recommend_tab, analysis_tab, technology_tab, about_tab = st.tabs(
-    ["🏠 Home", "🌾 Recommend Crop", "📊 Model Analysis",
-     "💻 Technology Used", "ℹ️ About"]
+recommend_tab, analysis_tab = st.tabs(
+    ["🌾 Recommend Crop", "📊 Model Analysis"]
 )
 
-with home_tab:
-    st.markdown('<div class="content-panel">', unsafe_allow_html=True)
-    st.markdown(
-        """
-        # 🌿 Welcome, Farmer!
-
-        Welcome to our Crop Recommendation & Soil Analyzer.
-
-        Our application uses Artificial Intelligence and the Random Forest
-        algorithm to recommend suitable crops based on soil nutrients and
-        environmental conditions.
-
-        ---
-
-        ## 🎯 About Our Project
-
-        Agriculture is an important part of our lives. Choosing a suitable crop
-        according to soil and weather conditions can help farmers make
-        informed agricultural decisions.
-
-        ---
-
-        ## 🔍 What Does Our App Analyze?
-
-        1. Nitrogen (N)
-        2. Phosphorus (P)
-        3. Potassium (K)
-        4. Temperature
-        5. Humidity
-        6. Soil pH
-        7. Rainfall
-
-        ---
-
-        ## 💡 Our Objective
-
-        To develop an AI-based application that analyzes soil and weather
-        information and recommends a crop.
-        """
-    )
-    st.markdown("</div>", unsafe_allow_html=True)
 
 with recommend_tab:
     st.markdown("## 🌾 Crop Recommendation")
@@ -359,83 +321,6 @@ with analysis_tab:
             fig.tight_layout()
             st.pyplot(fig)
             plt.close(fig)
-
-with technology_tab:
-    st.markdown(
-        """
-        ## 💻 Technologies Used
-
-        ### 1. Python
-        Used as the main programming language.
-
-        ### 2. Pandas
-        Used to load and process the CSV dataset.
-
-        ### 3. NumPy
-        Used for numerical operations.
-
-        ### 4. Scikit-learn
-        Used for machine learning model development and evaluation.
-
-        ### 5. Random Forest Classifier
-        Used to predict suitable crops.
-
-        ### 6. Streamlit
-        Used to develop the interactive web application.
-
-        ### 7. Google Colab
-        Used as the development environment.
-
-        ### 8. Joblib
-        Used to save and load the trained model.
-
-        ---
-
-        ## Project Workflow
-
-        1. Dataset collection
-        2. Data cleaning and preprocessing
-        3. Model training
-        4. Model evaluation
-        5. Crop prediction
-        6. Application development
-        """
-    )
-
-with about_tab:
-    st.markdown(
-        """
-        ## ℹ️ About Our Project
-
-        **Project Name:** Crop Recommendation & Soil Analyzer
-
-        **Course:** Introduction to Artificial Intelligence
-
-        **Machine Learning Algorithm:** Random Forest Classifier
-
-        **Dataset:** Crop Recommendation Dataset
-
-        **Application:** AI-based Crop Recommendation System
-
-        ---
-
-        ## Future Improvements
-
-        - Add crop descriptions.
-        - Display model accuracy.
-        - Add feature importance graphs.
-        - Provide additional agricultural information.
-        - Improve soil analysis features.
-
-        ---
-
-        ## Our Goal
-
-        To demonstrate how Artificial Intelligence can support
-        agricultural decision-making.
-        """
-    )
-
 st.markdown("---")
 st.markdown(
     "<div style='text-align:center; color:#183b20;'>"
