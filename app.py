@@ -99,7 +99,7 @@ st.markdown(
 .stMarkdown strong,
 .stText,
 label {
-    color: #FFDB58 !important;
+    color:#183b20  !important;
 }
 
 /* Navigation tab text */
@@ -110,7 +110,7 @@ button[data-baseweb="tab"] {
 
 /* Main page text */
 [data-testid="stMarkdownContainer"] {
-    color: #183b20 !important;
+    color: #FFDB58 !important;
 }
 
 /* Input labels */
