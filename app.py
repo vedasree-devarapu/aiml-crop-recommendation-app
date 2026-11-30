@@ -99,7 +99,7 @@ st.markdown(
 .stMarkdown strong,
 .stText,
 label {
-    color: #183b20 !important;
+    color: #FFDB58 !important;
 }
 
 /* Navigation tab text */
