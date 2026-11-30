@@ -110,7 +110,7 @@ button[data-baseweb="tab"] {
 
 /* Main page text */
 [data-testid="stMarkdownContainer"] {
-    color: #008000 !important;
+    color: 008000 !important;
 }
 
 /* Input labels */
