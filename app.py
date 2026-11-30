@@ -110,12 +110,12 @@ button[data-baseweb="tab"] {
 
 /* Main page text */
 [data-testid="stMarkdownContainer"] {
-    color: 008000 !important;
+    color: #008000 !important;
 }
 
 /* Input labels */
 [data-testid="stWidgetLabel"] {
-    color: #FFDB58 !important;
+    color: #183b20 !important;
 }
     </style>
     """,
