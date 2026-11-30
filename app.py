@@ -103,9 +103,28 @@ label {
 }
 
 /* Navigation tab text */
-button[data-baseweb="tab"] {
-    color : black !important;
+.stTabs [data-baseweb="tab"] {
+    color: #1B4332 !important;
     font-weight: bold !important;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.stTabs [data-baseweb="tab"]:hover {
+    color: #2D6A4F !important;
+    background-color: #E8F5E9 !important;
+    border-radius: 8px 8px 0 0;
+}
+
+/* Selected tab */
+.stTabs [aria-selected="true"] {
+    color: #1B4332 !important;
+}
+
+/* Selected tab underline */
+.stTabs [data-baseweb="tab-highlight"] {
+    background-color: #2D6A4F !important;
+    height: 4px !important;
 }
 
 /* Main page text */
